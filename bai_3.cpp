@@ -1,5 +1,4 @@
 #include <iostream>
-// agy --conversation=0958380c-360d-4d5c-8d0a-553845171118
 using namespace std;
 
 class cTime {
